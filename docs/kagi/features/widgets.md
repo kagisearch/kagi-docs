@@ -211,7 +211,7 @@ This widget can convert from Unix epoch to local/UTC time.
 
 ## Videos
 
-This widget shows relevant videos inline to the results page.
+This widget shows relevant videos inline to the results page. For details on playing supported videos from search results, see [Embedded Video Playback](embedded-video-playback.md).
 
 ## Weather
 

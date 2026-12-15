@@ -28,5 +28,6 @@ Here's what that looks like disabled:
 - **Search Snaps** — Choose whether to allow the use of [search snaps](../features/snaps.md). For example, `@r` will be expanded into `site:reddit.com` when searching.
 - **Safe Search** — Decide whether to exclude sensitive content, primarily adult material, from search results. Known scam and phishing sites will be blocked entirely rather than lowered in rank.
 - **Image Safe Search** — Choose whether to omit explicit adult material from image search.
+- **Embedded Video Playback** — Choose how Kagi handles clicks on supported video thumbnails. See [Embedded Video Playback](../features/embedded-video-playback.md) for details.
 
 

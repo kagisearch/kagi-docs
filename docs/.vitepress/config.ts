@@ -194,6 +194,7 @@ function sidebarKagi() {
                         { text: 'Code Searches', link: '/kagi/features/code' },
                         { text: 'Verbatim Search', link: '/kagi/features/verbatim' },
                         { text: 'Widgets', link: '/kagi/features/widgets' },
+                        { text: 'Embedded Video Playback', link: '/kagi/features/embedded-video-playback' },
                         { text: 'Snaps', link: '/kagi/features/snaps' },
                         { text: 'Exclude AI Images', link: '/kagi/features/exclude-ai-images' },
                         { text: 'Quick Answer', link: '/kagi/ai/quick-answer' },
