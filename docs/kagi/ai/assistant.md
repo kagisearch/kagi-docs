@@ -41,16 +41,12 @@ The Assistant's web access can be toggled via the button below the prompt field.
 
 ## Which model to choose
 
-There is no definite answer to the question of what the best LLM is.
-As the number of competing models increases, users may find it difficult to find the right one for their task.
-To aid in this, Kagi maintains a list of recommended models at the top of the LLM list.
+The best model depends on your task. If you're unsure where to start, try one of the models under **Kagi Recommended** at the top of the model picker.
+The Kagi Assistant team handpicks these models based on their experience using them.
 
 ![Screenshot showing the recommended models in Assistant model selection menu](./media/kagi_recommended.png){width=330 height=308}
 
 *Kagi recommended models as of July 1, 2026.*
-
-The recommendations are based on the [Kagi LLM Benchmarking Project](./llm-benchmark.md).
-The benchmark tests measure model quality in various scenarios.
 
 Another important aspect is the privacy policy of the model provider.
 See our [LLM Privacy Comparison](./llms-privacy.md) for a detailed overview of how each provider handles your data.
