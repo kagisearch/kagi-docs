@@ -33,7 +33,7 @@ You can also bring Kagi to your organization with our [Team plan](https://help.k
 
 ## How searches are counted (Starter Plan)
 
-* [Bangs](../features/bangs.md) and search suggestions (while typing) are never counted as searches.
+* [Bangs](../features/bangs.md) (except Feeling Lucky, as it requires a search to be made first) and search suggestions (while typing) are never counted as searches.
 * Reloading the same search within a short time (~2 minutes) does not count as an additional search.
 * Each [lens](../features/lenses.md) and content type (e.g. images, news) is considered a separate search.
 * Loading more results counts as an additional search.
