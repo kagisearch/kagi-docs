@@ -200,6 +200,8 @@ To use this feature, simply paste the URL in your Assistant conversation (make s
 | Mistral AI    | [Mistral Medium 3.5](https://kagi.com/assistant?profile=mistral-medium-3-5)                       | mistral-medium-3-5       | Ultimate |
 | Mistral AI    | [Mistral Large 3](https://kagi.com/assistant?profile=mistral-large)                               | mistral-large            | All      |
 | Mistral AI    | [Mistral Large 4](https://kagi.com/assistant?profile=mistral-large-4)                             | mistral-large-4          | Ultimate |
+| Mistral AI    | [Mistral 5 Nano](https://kagi.com/assistant?profile=mistral-5-nano)                               | mistral-5-nano           | All      |
+| Mistral AI    | [Mistral 5 Flash](https://kagi.com/assistant?profile=mistral-5-flash)                             | mistral-5-flash          | All      |
 | MiniMax       | [MiniMax M3.1 Flash](https://kagi.com/assistant?profile=minimax-m3-1-flash)                       | minimax-m3-1-flash       | All      |
 | Moonshot AI   | [Kimi K3.1 Pro](https://kagi.com/assistant?profile=kimi-k3-1-pro)                                 | kimi-k3-1-pro            | Ultimate |
 | Nous Research | [Hermes-4-405B (reasoning)](https://kagi.com/assistant?profile=hermes-4-405b-thinking)            | hermes-4-405b-thinking   | All      |
