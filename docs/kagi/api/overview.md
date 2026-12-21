@@ -92,9 +92,7 @@ The API uses a pay-per-use model. You are invoiced when your usage reaches $100 
 
 ## Migrating from the Beta API
 
-v0 API users can switch to v1 and continue using any remaining v0 API credit. 
-
-v1 runs on a pay-per-use model, once your v0 credits are exhausted, you will need a payment method on file to continue using the API.
+v1 runs on a pay-per-use model, once your legacy v0 credits are exhausted, you will need a payment method on file to continue using the API.
 
 > [!NOTE]
 > The summarizer endpoint is not yet available in v1. It will be available in the next few weeks.
