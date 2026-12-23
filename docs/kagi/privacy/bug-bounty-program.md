@@ -365,6 +365,7 @@ that enhance the security and consistency of our services.
 | Severity | Report name | Rewarded | Date |
 |:---------|:----------------|:-----------|:-----------|
 |MODERATE|[Kagi Summarizer] Hardcoded API key in compiled application |$120|30-12-2025|
+|LOW|[Kagi Search] Open redirect via the Turnstile page|$100|23-11-2026|
 
 
 **Prashanth Pambala**
@@ -608,3 +609,14 @@ that enhance the security and consistency of our services.
 |:---------|:----------------|:-----------|:-----------|
 |MODERATE|[Kagi Translate] Session hijacking|$150|27-07-2026|
 |MODERATE|[Kagi Assistant] Stored XSS|$150|07-09-2026|
+|MODERATE|[Kagi Translate] Kagi Search session hijacking via the browser extension|$400|08-11-2026|
+
+
+**Pierre Rudloff**
+
+- Email: `***act@rudloff.pro`
+- Valid reports
+
+| Severity | Report name | Rewarded | Date |
+|:---------|:----------------|:-----------|:-----------|
+|LOW|[Kagi Search] XSS in search result descriptions|$150|02-11-2026|
