@@ -13,6 +13,12 @@ international money transfers) in U.S. dollars after the bug is fixed.
 8. Security research should follow industry standards, and no legal actions should be initiated against
 security researchers as long as they comply with this policy and guidelines.
 
+## Submission Rules
+
+1. Use one email address for all of your reports. If you send reports from several addresses or aliases, we will ignore those submissions and may stop accepting reports from you.
+2. If several reports share the same root cause, only the first is eligible for a reward.
+3. Only send issues you have reproduced yourself, and we encourage you to write the report yourself. We may close unverified or bulk submissions without a detailed reply.
+4. Send your report as plain text in the email body, including the steps to reproduce. You can attach a PDF. Our mail server may reject archives and scripts. If your email bounces, send a short version and we'll tell you how to share the rest.
 
 ## Bounty Process
 
@@ -157,6 +163,7 @@ The following bugs are unlikely to be eligible for a bounty reward:
 - Missing nonmandatory DNS records
 - Missing 2FA implementation
 - Security Header Issues
+- Known vulnerabilities in third-party or open-source components that were publicly disclosed or fixed upstream before your report
 
 ## Rewards
 
