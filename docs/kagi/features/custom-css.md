@@ -404,6 +404,51 @@ body { font-family: "Lexend", sans-serif; }
 
 </details>
 
+<details><summary>Hide all AI features</summary>
+The "AI Feature Access" switch, when disabled, does not yet hide all AI features. This CSS snippet hides links to the Assistant, Summarizer, etc.
+
+```
+/* Main summarize link */
+._0_summarize_link,
+
+/* Assistant links */
+a[href^="/assistant"],
+a[href^="https://assistant.kagi.com"],
+
+/* FastGPT links */
+a[href^="/fastgpt"],
+
+/* Summarize links */
+a[href^="/summarizer"],
+
+/* Kagi translate */
+a[href^="https://translate.kagi.com"],
+
+/* Kagi news base page containing AI-generated headlines */
+a[href="https://news.kagi.com"],
+.search_form_box:has(#searchBar:placeholder-shown) .newsRedirect,
+
+/* Remove quick answer from autocomplete suggestions */
+.auto_item:has([*|href="#bolt"]),
+
+/* <hr> that are left as clutter when the above are removed */
+._0_k_ui_dropdown_data_list hr,
+
+/* Quick Answer mode button */
+.qa-mode-box,
+.quick-answer-trigger-link {
+   display: none !important;
+}
+
+/* Optional tweak that hides visual artifacts present from removing the AI links */
+.app_nav_dropdown .nav-item-link+.nav-item-link {
+   margin-top: 0px !important;
+}
+```
+[**Project page**](https://codeberg.org/zerodogg/kagi-no-ai)
+
+</details>
+
 ## Creating Your Own Theme
 
 [Cascading Style Sheets](https://en.wikipedia.org/wiki/CSS) (CSS) is a language used to stylize HTML elements in web pages. Using CSS, you can fully customize Kagi's search and landing pages from your [Appearance settings](https://kagi.com/settings/custom_css).
