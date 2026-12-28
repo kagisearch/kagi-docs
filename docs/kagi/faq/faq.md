@@ -329,7 +329,7 @@ Read our full article on [why pay for search](../why-kagi/why-pay-for-search.md)
 
 ### What are the limitations of the Trial plan?
 
-The Trial Plan has a limit of 100 searches and 50 interactions with Kagi AI tools ([quick answer](../ai/quick-answer.md) or [summarize page](../ai/summarize-page.md)).
+The Trial Plan has a limit of 100 searches and 50 interactions with Kagi AI tools ([quick answer](../ai/quick-answer.md) or [summarize page](../summarizer/index.md)).
 
 ### Does Kagi have any student discounts?
 
