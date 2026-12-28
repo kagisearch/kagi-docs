@@ -43,7 +43,7 @@ Why do Kagi's search results stand out even though other search engines have acc
 **Innovative search experience**: Product features such as [promoting and blocking domains](../features/website-info-personalized-results.md) allow users to be in control of their search feed. The most promoted and blocked domains among Kagi users can be seen [in Kagi Stats](https://kagi.com/stats?stat=leaderboard).
 
 With [Search Lenses](../features/lenses.md), users can explore search results from a subset of the web, for example, their favorite hobby or work-related websites.
-With [Quick Answers](../ai/quick-answer.md), users can get a brief summary of the search results, and [Summarize Page](../ai/summarize-page.md) allows Kagi users to summarize any result (even a YouTube video!).
+With [Quick Answers](../ai/quick-answer.md), users can get a brief summary of the search results, and [Summarize Page](../summarizer/index.md) allows Kagi users to summarize any result (even a YouTube video!).
 
 
 

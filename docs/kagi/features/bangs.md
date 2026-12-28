@@ -112,9 +112,9 @@ zm   | Zambia
 
 ### AI related bangs
 
-- **!sum** \<url> - Summarize the page in [Universal Summarizer](../ai/summarize-page.md) using the default setting (currently key moments)
-- **!sumk** \<url> -  Key moments of the page in [Universal Summarizer](../ai/summarize-page.md)
-- **!summ** \<url> -  Summary of the page in [Universal Summarizer](../ai/summarize-page.md)
+- **!sum** \<url> - Summarize the page in [Universal Summarizer](../summarizer/index.md) using the default setting (currently key moments)
+- **!sumk** \<url> -  Key moments of the page in [Universal Summarizer](../summarizer/index.md)
+- **!summ** \<url> -  Summary of the page in [Universal Summarizer](../summarizer/index.md)
 - **!discussdoc** \<url> - Discuss Document chat
 - **!fgpt** \<query> - Invoke FastGPT with the query
 - **!quick** \<search terms> - Search & open "Quick Answer"
