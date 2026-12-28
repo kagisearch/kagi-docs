@@ -74,7 +74,7 @@ Clicking on the three dots (...) to the right of each search result will bring a
 - **More results from this site** will perform the same Kagi search again, but with results limited to that website.
 - **Remove results from this site** will perform the same Kagi search again, but with results from that website removed.
 - **Open page in Web Archive** will show you the history of the webpage at the [Wayback Machine](https://archive.org/).
-- **Quick Summary** will use [Kagi Summarize](../summarizer.md) to give you a summary of the webpage.
+- **Quick Summary** will use [Kagi Summarize](../summarizer/index.md) to give you a summary of the webpage.
 - **Continue in Assistant** will take you to [Kagi Assistant](../ai/assistant.md) and use the webpage as context for asking questions.
 
 ## Watch a Tutorial
