@@ -85,3 +85,9 @@ You can drag one of the following links to the bookmarks bar in your browser to 
 
 ## Terminal reader for Kagi News
 - [Kite TUI](https://github.com/KernelFreeze/kite-tui) is a terminal reader for Kagi News. It loads the public category index, fetches category RSS feeds, and lets you browse the latest Kagi summaries without leaving the terminal.
+
+## Omarchy
+
+[Omarchy](https://omarchy.org/) is an Arch Linux-based desktop built on Hyprland.
+
+- [Kagi News for Omarchy](https://github.com/codefriendly/omarchy-kagi-news): Read [Kagi News](https://news.kagi.com/) by category from the Omarchy bar, with summaries, highlights, timelines, and numbered source links.
