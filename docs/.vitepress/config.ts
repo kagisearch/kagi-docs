@@ -213,7 +213,7 @@ function sidebarKagi() {
                     ]
                 },
                 { text: 'Kagi Translate', link: '/kagi/translate/' },
-                { text: 'Kagi Maps', link: '/kagi/maps' },
+                { text: 'Kagi Maps', link: '/kagi/maps/' },
                 { text: 'Kagi News', link: '/kagi/news/' },
                 { text: 'Kagi Summarize', link: '/kagi/summarizer/' },
             	{
@@ -221,7 +221,7 @@ function sidebarKagi() {
                 collapsed: true,
                 link: '/kagi/mail/',
                 items: [
-                    { text: 'User Guide', link: '/kagi/mail/index' },
+                    { text: 'User Guide', link: '/kagi/mail/' },
                     { text: 'FAQ',             link: '/kagi/mail/faq'             },
                 ]
             	},
