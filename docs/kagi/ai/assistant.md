@@ -211,7 +211,7 @@ To use this feature, simply paste the URL in your Assistant conversation (make s
 | OpenAI        | [GPT 6 Luna](https://kagi.com/assistant?profile=gpt-6-luna)                                       | gpt-6-luna               | Ultimate |
 | OpenAI        | [ChatGPT](https://kagi.com/assistant?profile=chatgpt-4o)                                          | chatgpt-4o               | Ultimate |
 | xAI           | [Grok 4.7](https://kagi.com/assistant?profile=grok-4-7)                                           | grok-4-7                 | Ultimate |
-| Z.ai          | [GLM 5.3](https://kagi.com/assistant?profile=glm-5-3)                                             | glm-5-3                  | Ultimate |
+| Z.ai          | [GLM 5.4](https://kagi.com/assistant?profile=glm-5-4)                                             | glm-5-4                  | Ultimate |
 | Z.ai          | [GLM 5.3 Flash](https://kagi.com/assistant?profile=glm-5-3-flash)                                 | glm-5-3-flash            | All      |
 
 
