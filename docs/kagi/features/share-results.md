@@ -1,3 +1,7 @@
+::: tip
+Kagi is now available for anyone to try without an account, so this feature has been removed! Share Kagi with your friends and family simply by sharing the URL from your browser or OS share feature.
+:::
+
 # Sharing Results
 
 You can easily share your results, including image, video, news, and podcast searches by clicking the share icon:
